@@ -1,0 +1,14 @@
+<svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+  <g id="upper-jaw">
+    <rect id="tooth-11" x="350" y="50" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="tooth-12" x="400" y="50" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="tooth-13" x="450" y="50" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="gum-upper-front" x="340" y="105" width="160" height="20" fill="#ffcccc" opacity="0.6" stroke="#333" stroke-width="1" cursor="pointer"/>
+  </g>
+  <g id="lower-jaw">
+    <rect id="tooth-41" x="350" y="180" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="tooth-42" x="400" y="180" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="tooth-43" x="450" y="180" width="40" height="50" fill="#e0e0e0" stroke="#333" stroke-width="2" cursor="pointer"/>
+    <rect id="gum-lower-front" x="340" y="235" width="160" height="20" fill="#ffcccc" opacity="0.6" stroke="#333" stroke-width="1" cursor="pointer"/>
+  </g>
+</svg>
